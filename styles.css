@@ -27,7 +27,8 @@
     --background-banner: linear-gradient(115deg, #1c3a2a, #0c2017 78%);
     --background-glow: radial-gradient(ellipse at 70% 30%, rgba(116, 153, 104, 0.17), transparent 65%);
     --image-hero: url('assets/home_hero.webp');
-
+    --art_smart: url('assets/art_smart.png');
+    --art_component: url('assets/art_component.png');
     /* Typography and layout */
     --font-heading: 'Michroma', 'Arial', sans-serif;
     --font-body: 'Michroma', 'Arial', sans-serif;
@@ -163,15 +164,31 @@ p + p { margin-top: 16px; }
 .service-card:hover, .blog-card:hover { border-color: var(--color-sage); transform: translateY(-4px); }
 .card-art, .blog-thumb { position: relative; aspect-ratio: 1.75; overflow: hidden; display: block; border-bottom: 1px solid var(--color-border); }
 .card-art > span { position: absolute; left: 18px; bottom: 12px; font-size: 29px; color: var(--color-text); z-index: 2; }
-.art-security { background-image: linear-gradient(130deg, rgba(10, 30, 21, .1), rgba(10, 30, 21, .47)), var(--image-hero); background-size: cover; background-position: 57% 50%; }
+.art-security { 
+    background-image: linear-gradient(130deg, rgba(10, 30, 21, .1), rgba(10, 30, 21, .47)), var(--image-hero);
+     background-size: cover; 
+    background-position: 57% 50%; }
 /* CSS-generated artwork: distinct smart-home and component thumbnails, no stock assets. */
-.art-smart, .art-component { position: relative; isolation: isolate; background-color: var(--color-background-deep); overflow: hidden; }
-.art-smart { background-image: radial-gradient(ellipse at 65% 40%, #416049 0%, #172f24 42%, #07130f 85%); }
-.art-smart::before { content: ''; position: absolute; width: 40%; height: 72%; top: 12%; left: 33%; border: 2px solid #b7c9b3; border-radius: 12% / 7%; transform: rotate(-15deg); background: linear-gradient(155deg, #263e31, #0b1712); box-shadow: 0 18px 35px #0007, inset 0 0 0 7px #0e1b14; }
-.art-smart::after { content: ''; position: absolute; width: 25%; height: 44%; top: 23%; left: 40%; transform: rotate(-15deg); border-radius: 6px; background: repeating-linear-gradient(to bottom, #a5c4a0 0 2px, transparent 2px 17%), linear-gradient(135deg, rgba(229, 161, 109, .2), transparent); border: 1px solid #63836b; box-shadow: 0 0 20px #c3e2a72b; }
-.art-component { background-image: radial-gradient(ellipse at 55% 55%, #3c5740 0%, #152f23 43%, #07130f 88%), repeating-linear-gradient(0deg, transparent 0 20px, #ffffff09 21px 22px); }
-.art-component::before { content: ''; position: absolute; width: 55%; height: 56%; left: 24%; top: 20%; transform: rotate(-12deg) skewY(4deg); border: 1px solid #a4bc92; border-radius: 6px; background: repeating-linear-gradient(90deg, transparent 0 11%, #7fa77b 11.5% 12%, transparent 12.5% 17%), repeating-linear-gradient(0deg, #203d2c 0 18%, #90ae7f 18.5% 19%, #203d2c 19.5% 31%); box-shadow: 0 15px 30px #0008; }
-.art-component::after { content: ''; position: absolute; width: 22%; aspect-ratio: 1; left: 40%; top: 33%; transform: rotate(-12deg); border: 1px solid #c5cbad; border-radius: 3px; background: radial-gradient(circle at 20% 20%, var(--color-accent) 0 4%, transparent 5%), linear-gradient(145deg,#172720,#0b110e); box-shadow: 0 6px 15px #000a, 0 0 30px #93c59742; }
+.art-smart, .art-component {
+     position: relative; 
+     isolation: isolate; 
+     background-color: var(--color-background-deep); 
+     overflow: hidden; 
+    }
+.art-smart { 
+    background-image: linear-gradient(130deg, rgba(10, 30, 21, .1), rgba(10, 30, 21, .47)), var(--art_smart);
+     background-size: cover; 
+    background-position: 57% 50%; 
+}
+
+
+
+
+.art-component {
+     background-image: linear-gradient(130deg, rgba(10, 30, 21, .1), rgba(10, 30, 21, .47)), var(--art_component);
+     background-size: cover; 
+    background-position: 57% 50%; 
+}
 .card-body { padding: 25px; flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
 .card-body .eyebrow { margin-bottom: 12px; }
 .card-body h3 { margin-bottom: 12px; }
